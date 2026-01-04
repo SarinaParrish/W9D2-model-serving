@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Data outputs (optional - keep predictions.csv if required)
+# data/predictions.csv
